@@ -3,3 +3,8 @@ MyWork:
 - 2FA Dark Mode Parity.
 - 2FA Lockout screen Finalize
 - 2FA Test Cases - In Progress
+
+December, 1 Dec 2026:
+MyWork:
+- 2FA Dark Mode Parity With android - Done.
+- 2FA Finalized UI and Development - Done
